@@ -1,0 +1,83 @@
+body{color: #b2f802;
+background-color: #000000;}
+
+.gato{text-align: center;
+position: relative;
+right: 140px;
+top: 25px;}
+
+.dog{text-align: center;
+position: relative;
+left: 100px;
+top: 50px;}
+
+.eduarda{text-align: center;
+position: relative;
+right:40px;
+top: 50px;}
+
+.arthur{position: relative;
+top:-285px;
+left:-180px;}
+
+.eliane{position: relative;
+top: -350px;
+ left:170px ;}
+
+.isa{position: relative;
+top:-60px;
+right:-1090px;}
+
+.veronica{position: relative;
+top:150px;
+left:185px;}
+
+.ada{position: relative;
+top:-60px;
+right:60px;}
+
+.ana{position: relative;
+top: 150px;
+right:200px;}
+
+.rosy{position: relative;
+top: 120px;
+text-align: center;
+font-size: x-large;}
+
+.paulo{
+background-color:#000000;
+ color: #b2f802;
+border-color:#b2f802;}
+
+.iasmin{text-align: center;
+ position: relative;
+ top: 150px;
+ text-align: center;
+ font-size: x-large;}
+
+ .iara{
+ background-color: #000000;
+ color: #b2f802;
+ border-color:#b2f802;}
+
+ .angela{text-align: center;
+ position: relative;
+ top:180px;
+ font-size:x-large;}
+
+ .juan{
+  background-color: #000000;
+   color: #b2f802;
+  border-color:#b2f802;}
+
+ .eryk{position: absolute;
+  top:525px ;
+  left: 45%;
+  font-size: xx-large;
+  color:#b2f802;
+  background-color:#000000;
+  border-color:#b2f802}
+
+ .azul{position: relative;
+  top:205px}
